@@ -1,0 +1,22 @@
+extends templates/default.pug
+block pagevars
+	-
+		pagedata = {
+			metaTitle : "Titolo pagina",
+			metaDescription : "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			url : "index.html",
+			nav_selected : "Home", //-stringa della voce di navigazione primaria
+			socialThumb : "assets/social-thumb.jpg",
+			locale : "it_IT",
+			noindex : false
+		},
+block content
+	.container
+		.row
+			.col
+				h1 Titolo della pagina
+				p Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+block scripts
+
+

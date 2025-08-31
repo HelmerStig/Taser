@@ -1,0 +1,39 @@
+// modern-css-reset
+@import "../../node_modules/modern-css-reset/src/reset.css";
+
+
+
+//custom mixins
+@import "mixins";
+
+// bs 5 setup
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/mixins";
+@import "../../node_modules/bootstrap/scss/utilities";
+@import "../../node_modules/bootstrap/scss/helpers/visually-hidden";
+
+// bs 5
+@import "../../node_modules/bootstrap/scss/utilities/api";
+@import "../../node_modules/bootstrap/scss/containers";
+@import "../../node_modules/bootstrap/scss/grid";
+@import "../../node_modules/bootstrap/scss/transitions";
+
+//collapse
+@import "../../node_modules/bootstrap/scss/nav";
+
+//css vars
+@import "vars";
+
+//fonts local (do not import if google fonts are used)
+@import "fonts_local";
+
+// general rules
+@import "general";
+@import "typography";
+@import "focus";
+
+/* stylelint-disable */
+//components
+@import "../components/**/*.scss";
+/* stylelint-enable */

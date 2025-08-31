@@ -1,0 +1,27 @@
+doctype html
+//-global vars
+include ../global/site_data
+//-components
+include ../global/components
+
+html(lang=sitedata.language)
+	//-page vars block
+	block pagevars
+	//-head
+	block head
+		include ../global/head
+
+	body
+
+		include ../global/gtm_body
+
+
+		//-header-zone
+
+		main#main
+			block content
+
+		//-footer-zone
+
+
+		block scripts

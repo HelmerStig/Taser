@@ -1,0 +1,20 @@
+
+mixin skiplinks(data)
+	if !data
+		-
+			data = {
+				//-component data list
+				items: [
+					{
+						label: "Vai al contenuto principale",
+						url: "#main"
+					},
+					{
+						label: "Vai al piede di pagina",
+						url: "#footer"
+					}
+				]
+			}
+	.skiplinks
+		for item in data.items
+			a.visually-hidden-focusable(href=item.url) !{item.label}

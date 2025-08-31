@@ -1,0 +1,90 @@
+:root {
+	//-colors
+	--color-primary: #005f94;
+	--color-primary-hover: #024970;
+	--color-secondary: #b35101;
+	--color-secondary-hover: #5f2b00;
+	--text-color: #000;
+	--border-color: #aaa;
+	--border-color-light: #eee;
+	--border-color-lighter: #fafafa;
+	//-general
+	--body-bg: #fff;
+	--body-color: var(--text-color);
+	--link-color: var(--color-primary);
+	--border-radius: 8px;
+	//-fonts
+	--font-primary: "Roboto", sans-serif;
+	--font-secondary: "Roboto Slab", serif;
+	--font-mono: "Roboto Mono", monospace;
+	//-typography
+	--header-font: var(--font-secondary);
+	--header-weight: 500;
+	--header-color: var(--color-primary);
+	--header-line-height: 1.1;
+	--header-margin-bottom: 0.15em;
+	--h1-font-size: 3rem;
+	--h2-font-size: 2rem;
+	--h3-font-size: 1.5rem;
+	--h4-font-size: 1.25rem;
+	--h5-font-size: 1.125rem;
+	--h6-font-size: 1rem;
+	--p-font-size: 1rem;
+	--p-margin-bottom: 1em;
+	--p-line-height: 1.6;
+	--p-color: var(--text-color);
+	--hr-size: 1px;
+	--hr-color: var(--border-color);
+	--hr-margin: 1rem;
+	//-transition
+	--transition-default: all 0.3s ease-in-out;
+	//-icon
+	--icon-size-sm: 16px;
+	--icon-size: 24px;
+	--icon-size-lg: 32px;
+	--icon-size-xl: 40px;
+	
+	// focus outline
+	--outline-color: orange;
+	--outline-width: 2px;
+}
+//mobile
+@include media-breakpoint-up(sm) {
+	:root {
+	
+	}
+}
+
+//Tablet portrait ---------------------------------------------------------------------------------------
+@include media-breakpoint-up(sm) {
+	:root {
+	
+	}
+}
+
+//Tablet landscape --------------------------------------------------------------------------------------
+@include media-breakpoint-up(lg) {
+	:root {
+	
+	}
+}
+
+//Laptop ------------------------------------------------------------------------------------------------
+@include media-breakpoint-up(xl) {
+	:root {
+	
+	}
+}
+
+//Desktop -----------------------------------------------------------------------------------------------
+@include media-breakpoint-up(xxl) {
+	:root {
+	
+	}
+}
+//dark theme
+@media (prefers-color-scheme: dark) {
+	:root {
+		//-general
+	}
+}

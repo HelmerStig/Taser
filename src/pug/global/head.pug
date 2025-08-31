@@ -1,0 +1,31 @@
+head
+
+	if sitedata.gtm
+		include gtm
+
+	meta(charset="utf-8")
+	meta(name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no")
+	meta(name="theme-color" content=sitedata.theme_color)
+	meta(name="format-detection" content="telephone=no")
+
+	link(rel="icon" type="image/png" href="assets/favicon.png")
+	title #{pagedata.metaTitle}
+
+	if !pagedata.noindex
+		meta(name='description' content=pagedata.metaDescription)
+		include opengraph
+	else
+		meta(name='robots', content='noindex')
+
+	if sitedata.facebook_domain_verification
+		// Facebook domain verification
+		meta(name='facebook-domain-verification' content=sitedata.facebook_domain_verification)
+
+	if sitedata.bootstrap_js
+		script(src='js/vendor/bootstrap.min.js' defer='defer')
+
+	include google_fonts
+
+	block css
+
+	// head code below is added by webpack

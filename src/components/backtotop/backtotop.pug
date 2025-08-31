@@ -1,0 +1,23 @@
+
+mixin backtotop(data)
+	if !data
+		-
+			data = {
+				//-component data list
+				offset: 100,
+				animate: true,
+				collapse: false,
+				icon : {
+					icon : "alert",
+					size : false
+				}
+			}
+	button.backtotop(
+		type="button"
+		data-wd-offset=data.offset
+		aria-hidden="true"
+		class=data.animate ? "animate" : undefined
+		class=data.collapse ? "collapse" : undefined
+	)
+		+icon(data.icon)
+		span.visually-hidden Torna su

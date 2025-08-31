@@ -1,0 +1,48 @@
+//Mobile------------------------------------------------------------------------------------------------------
+body {
+	background-color: var(--body-bg);
+	color: var(--body-color);
+}
+
+a {
+	color: var(--link-color);
+}
+
+button {
+	margin: 0;
+}
+
+//Small tablet ------------------------------------------------------------------------------------------
+@include media-breakpoint-up(sm) {
+}
+
+//Tablet portrait ---------------------------------------------------------------------------------------
+@include media-breakpoint-up(md) {
+}
+
+//Tablet landscape --------------------------------------------------------------------------------------
+@include media-breakpoint-up(lg) {
+}
+
+//Laptop ------------------------------------------------------------------------------------------------
+@include media-breakpoint-up(xl) {
+}
+
+//Desktop -----------------------------------------------------------------------------------------------
+@include media-breakpoint-up(xxl) {
+}
+
+//Hover states ------------------------------------------------------------------------------------------
+@media (hover: hover) {
+	button,
+	input[type="checkbox"] + label,
+	input[type="radio"] + label {
+		&:hover {
+			cursor: pointer;
+		}
+	}
+}
+
+//Transitions (A11y reduced motion disabled) ------------------------------------------------------------
+@media screen and (prefers-reduced-motion: no-preference) {
+}

@@ -1,0 +1,13 @@
+
+mixin icon(data)
+	if !data
+		-
+			data = {
+				icon : "alert",
+				size : false
+			}
+	svg.icon(
+		aria-hidden="true"
+		class= data.style
+		)
+		use(href="svg/wd-sprite.svg#"+data.icon)
